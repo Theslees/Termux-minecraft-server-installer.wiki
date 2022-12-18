@@ -19,11 +19,11 @@ Alpine or Alpine-based;
 
 *you can run this command in any directory u want, creating a folder with your brand new server in that directory*
 
-`git clone https://github.com/Theslees/termux-Optimized-MC-Java-server mc && cd mc && chmod +x one-time-install.sh`
+`git clone https://github.com/Theslees/Termux-minecraft-server-installer CHOOSE_SERVER_FOLDER_NAME && cd CHOOSE_SERVER_FOLDER_NAME && chmod +x install.sh`
 
-*Execute With or Without root, up to preference!~*
+*Execute With or Without root- up to you!*
 
-`./one-time-install.sh`
+`./install.sh`
 
 ## Update
 
