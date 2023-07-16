@@ -17,9 +17,11 @@ Alpine or Alpine-based;
 
 ## Install
 
-*you can run this command in any directory u want, creating a folder with your brand new server in that directory*
+*you can run this command in any directory you want; It'll create a folder with your brand new server in that directory* 
 
-`git clone https://github.com/Theslees/Termux-minecraft-server-installer YOUR_INSTANCE_NAME && cd YOUR_INSTANCE_NAME && chmod +x install.sh`
+(Note; Make sure to change <YOUR_INSTANCE_NAME> to what you want your directory to be called, wont effect the name of the level/world in your server instance though.)
+
+`git clone https://github.com/Theslees/Termux-minecraft-server-installer <YOUR_INSTANCE_NAME> && cd <YOUR_INSTANCE_NAME> && chmod +x install.sh`
 
 *Execute With or Without root, up to you!*
 
