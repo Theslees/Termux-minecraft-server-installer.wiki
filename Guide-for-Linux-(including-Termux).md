@@ -32,12 +32,24 @@ Alpine or Alpine-based;
 
 `git fetch -q`
 
------------------------------------------------------------------------------
+## Adding yourself to the Whitelist (enabled by default)
 
-**Conclusion; After finishing the setup and script, you should be able to run "mc" in your terminal to start the server anytime you want. to connect to your server.**
+*The server configs has whitelists enabled by default, You can disable it, or (even better) add people to the whitelist. The proper command syntax is `whitelist add`, here's how you'd use it inside the server's console.*
+
+Usage;
+
+`whitelist add Theslees`
+
+Use this command to whitelist usernames to permit whoever you want into your server!
+
+## **Conclusion;** 
+
+After finishing the setup, you should be able to run "mc" in your terminal to start the server anytime you want <3.
+
 -------------------------------------
-**(TERMUX USERS; you can go to your phone's Wifi Settings, and click on your connection to see more details about it. There you find your ip address, which u use to connect to your mc server. should look something like 192.168.0.XX.)**
 
-`TERMUX WARNING; i am not responsible for batteries frying or anything that may happen. You are doing this on your own will, and you are aware of the Risks that come with putting your phone through this.`
+**WARNING FOR TERMUX USERS; i am not responsible for batteries frying or anything that may happen. You are doing this on your own will, and you are aware of the Risks that come with putting your phone through this.**
+
+**NOTE FOR TERMUX USERS; you can go to your phone's Wifi Settings, and click on your connection to see more details about it. You should find your local ip address, which u can use to connect to your mc server. should look something this;  192.168.0.XX. Connecting to "localhost" on your mc client should also work.**
 
 -----------------------------------------------------------------------------
